@@ -4,6 +4,7 @@ Los atributos de la imagen pueden ser los siguientes:
 
 ALT="Texto que aparece al situar el cursor sobre la imagen"
     También muestra este mismo texto en caso de que el navegador no cargue la imagen.
+
 ALIGN=
     Nos indica la posición de la imagen respecto del texto. Después del signo igual, pueden ir los valores:
 
